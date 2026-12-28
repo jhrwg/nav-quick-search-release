@@ -5,6 +5,7 @@
 ## 下载
 
 - 最新版本：`nav-quick-search-1.0.0-debug.apk`
+- 直链：https://github.com/jhrwg/nav-quick-search-release/releases/download/v1.0.0/nav-quick-search-1.0.0-debug.apk
 - SHA-256：`B92611458042A13B7E67E1D1B29AE7734F78EE91401D364B5A23D2314DF8A52C`
 
 ## 安装
